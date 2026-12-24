@@ -36,7 +36,7 @@ function fetchCity(city, cardId) {
         showError("API Error");
     });
 }
-
+//get whether function
 function getWeather(lat, lon, cardId) {
 
     $.ajax({
