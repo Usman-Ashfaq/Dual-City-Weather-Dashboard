@@ -27,7 +27,7 @@ function fetchCity(city, cardId) {
 
         let lat = data[0].lat;
         let lon = data[0].lon;
-
+//calling gather function 
         getWeather(lat, lon, cardId);
         getAir(lat, lon, cardId);
     })
