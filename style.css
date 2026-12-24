@@ -1,4 +1,5 @@
 to add transition after clicking button
+/* This is a single-line CSS comment */
 .card {
     transition: 0.3s;
 }
