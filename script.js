@@ -5,11 +5,12 @@ $("#searchBtn").click(function () {
 
     let city1 = $("#city1").val();
     let city2 = $("#city2").val();
-//function to fetch the city name
+//calling function  fetch the city name
     fetchCity(city1, "#card1");
     fetchCity(city2, "#card2");
 });
 
+//function to fetch the city name
 function fetchCity(city, cardId) {
 
     $.ajax({
