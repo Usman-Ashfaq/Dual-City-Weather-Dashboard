@@ -72,7 +72,7 @@ function getAir(lat, lon, cardId) {
         else $(cardId).css("background", "red");
     });
 }
-
+//function to show error
 function showError(msg) {
     $(".alert").show().text(msg);
 }
