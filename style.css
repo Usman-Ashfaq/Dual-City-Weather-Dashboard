@@ -1,5 +1,5 @@
-to add transition after clicking button
-/* This is a single-line CSS comment */
+
+/* to add transition after clicking button */
 .card {
     transition: 0.3s;
 }
