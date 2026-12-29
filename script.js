@@ -52,7 +52,7 @@ function getWeather(lat, lon, cardId) {
         $(cardId).find(".humidity").text(humidity + " %");
     });
 }
-
+//function to get air quality
 function getAir(lat, lon, cardId) {
 
     $.ajax({
