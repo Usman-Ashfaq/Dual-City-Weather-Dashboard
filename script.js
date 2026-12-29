@@ -1,11 +1,11 @@
-// taking api key
+
 let API_KEY = "d8386f28aa88c28942ddce7f82336e2c";
-//search button
+
 $("#searchBtn").click(function () {
 
     let city1 = $("#city1").val();
     let city2 = $("#city2").val();
-//calling function  fetch the city name
+
     fetchCity(city1, "#card1");
     fetchCity(city2, "#card2");
 });
