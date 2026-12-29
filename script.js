@@ -1,4 +1,4 @@
-
+//sample api key 
 let API_KEY = "d8386f28aa88c28942ddce7f82336e2c";
 
 $("#searchBtn").click(function () {
