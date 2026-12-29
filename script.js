@@ -5,7 +5,7 @@ $("#searchBtn").click(function () {
 
     let city1 = $("#city1").val();
     let city2 = $("#city2").val();
-
+//fetch city function is calling 
     fetchCity(city1, "#card1");
     fetchCity(city2, "#card2");
 });
