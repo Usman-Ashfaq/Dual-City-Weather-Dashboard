@@ -10,7 +10,7 @@ $("#searchBtn").click(function () {
     fetchCity(city2, "#card2");
 });
 
-//calling fetch city function to fetch the city name
+//calling fetch city function
 function fetchCity(city, cardId) {
 
     $.ajax({
